@@ -5,8 +5,7 @@ toc: true
 
 # Quadratische Gleichungen mit der abc-Formel lösen
 
-Bei einer quadratischen Gleichung stehen x² und x in derselben Gleichung. Durch Umformen bekommst du x nicht allein. Deshalb brauchen wir die abc-Formel.
-
+Manche quadratische Gleichungen lassen sich nicht ohne x und x² schreiben. Dann benötigt man die abc-Formel.
 ```js
 import * as Inputs from "npm:@observablehq/inputs";
 ```
@@ -103,7 +102,7 @@ const dc = view(Inputs.range([-6, 6], {value: -3, step: 1, label: "c – ohne x"
 
 ## Zusatz
 
-Vor dem Einsetzen muss alles auf einer Seite stehen. Stelle die Gleichung zuerst so um:
+Vor dem Ablesen von a, b und c muss alles auf einer Seite stehen. Stelle die Gleichung zuerst so um:
 
 **a · x² + b · x + c = 0**
 
