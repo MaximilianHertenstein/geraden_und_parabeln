@@ -1,9 +1,11 @@
 ---
-title: Quadratische Gleichungen lösen
+title: Quadratische Gleichungen mit der abc-Formel lösen
 toc: true
 ---
 
 # Quadratische Gleichungen mit der abc-Formel lösen
+
+Bei einer quadratischen Gleichung stehen x² und x in derselben Gleichung. Durch Umformen bekommst du x nicht allein. Deshalb brauchen wir die abc-Formel.
 
 ```js
 import * as Inputs from "npm:@observablehq/inputs";
