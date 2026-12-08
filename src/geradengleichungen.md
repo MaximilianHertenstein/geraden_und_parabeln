@@ -11,7 +11,12 @@ import * as Inputs from "npm:@observablehq/inputs";
 import {koordinatensystem} from "./koordinatensystem.js";
 ```
 
-Eine Geradengleichung zeigt, wie du zu einem x-Wert den y-Wert ausrechnest.
+Eine Geradengleichung gibt an, wie du zu einem x-Wert den y-Wert ausrechnest.
+
+**y = m · x + b**
+
+- **m** ist die Zahl, mit der x multipliziert wird.
+- **b** ist die Zahl ohne x.
 
 
 **y = ${String(wm).replace(".", ",")} · x ${wb >= 0 ? "+" : "−"} ${String(Math.abs(wb)).replace(".", ",")}**

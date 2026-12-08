@@ -11,6 +11,7 @@ export default {
         {name: "Geradengleichungen", path: "/geradengleichungen"},
         {name: "Steigungsdreieck", path: "/steigungsdreieck"},
         {name: "Parabeln zeichnen", path: "/parabeln-zeichnen"},
+        {name: "Quadratische Gleichungen lösen", path: "/diskriminante"},
         {name: "Schnittpunkt mit der y-Achse", path: "/achsenschnittpunkte"},
         {name: "Schnittpunkt mit der x-Achse", path: "/achsenschnittpunkte-x"},
         {name: "Punktprobe", path: "/punktprobe"},
